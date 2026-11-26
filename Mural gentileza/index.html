@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mural da Gentileza</title>
+    <!-- Ícones: Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Fonte: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Camada de Fundo Imersiva -->
+    <div class="city-background">
+        <div class="road-lines"></div>
+        <div class="city-glow"></div>
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <!-- Tela de Abertura -->
+    <div id="opening-screen" class="opening-screen">
+        <div class="opening-content">
+            <h1 class="glitch-text">MURAL DA<br>GENTILEZA</h1>
+            <p class="opening-subtitle">"DEIXE SUA MARCA POSITIVA NO CAMINHO."</p>
+            <button id="btn-init" class="btn-glow">ENTRAR NO MURAL</button>
+        </div>
+        <div class="opening-cars">
+            <div class="car-light left"></div>
+            <div class="car-light right"></div>
+        </div>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <main id="main-content" class="hidden">
+        <section class="section">
+            <div class="content-wrapper reveal">
+                <h2 class="title-main">Deixe sua Marca</h2>
+                <p class="subtitle">Qual atitude de gentileza você gostaria de ver mais no trânsito?</p>
+
+                <div class="mural-input-area glass">
+                    <input type="text" id="mural-text" placeholder="Digite sua mensagem de gentileza...">
+                    <button id="btn-add-mural" class="btn-primary">ADICIONAR AO MURAL</button>
+                </div>
+
+                <div id="mural-grid" class="mural-grid">
+                    <!-- Mensagens iniciais para não começar vazio -->
+                    <div class="mural-card glass">Sempre agradecer quando alguém der passagem! <i class="fas fa-heart"></i></div>
+                    <div class="mural-card glass">Respeitar a faixa de pedestres sem exceções. <i class="fas fa-heart"></i></div>
+                    <div class="mural-card glass">Ter paciência com quem está aprendendo a dirigir. <i class="fas fa-heart"></i></div>
+                    <div class="mural-card glass">Dar prioridade a quem realmente precisa. <i class="fas fa-heart"></i></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
